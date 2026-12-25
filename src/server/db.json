@@ -1,0 +1,74 @@
+{
+  "lists": [
+    {
+      "id": "1",
+      "name": "Today"
+    },
+    {
+      "id": "2",
+      "name": "Yesterday"
+    },
+    {
+      "id": "3",
+      "name": "Hello"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "9",
+      "completed": true,
+      "important": false,
+      "listId": "3"
+    },
+    {
+      "id": "2",
+      "title": "8",
+      "completed": false,
+      "important": false,
+      "listId": "3"
+    },
+    {
+      "id": "3",
+      "title": "7",
+      "completed": false,
+      "important": false,
+      "listId": "3"
+    },
+    {
+      "id": "4",
+      "title": "Finish homework",
+      "completed": false,
+      "important": false,
+      "listId": "1"
+    },
+    {
+      "id": "5",
+      "title": "Study React Native",
+      "completed": false,
+      "important": true,
+      "listId": "1"
+    },
+    {
+      "id": "6",
+      "title": "Buy groceries",
+      "completed": false,
+      "important": false,
+      "listId": "1"
+    },
+    {
+      "id": "7",
+      "title": "Complete assignment",
+      "completed": true,
+      "important": false,
+      "listId": "2"
+    },
+    {
+      "id": "8",
+      "title": "Review lecture",
+      "completed": false,
+      "important": false,
+      "listId": "2"
+    }
+  ]
+}
